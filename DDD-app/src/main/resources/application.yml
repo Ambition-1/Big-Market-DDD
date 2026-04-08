@@ -1,0 +1,5 @@
+spring:
+  config:
+    name: DDD-app
+  profiles:
+    active: dev
